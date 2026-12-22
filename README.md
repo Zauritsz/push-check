@@ -14,3 +14,7 @@ Something is fine? Put it in a file called `.pushcheck-ok`, one per line: `READM
 It knows common kinds of secrets, not all of them. "Clean" means it found nothing, not that nothing is there. If a key was ever pushed, replace the key.
 
 Test: `node test.mjs`
+
+## License
+
+[MIT](LICENSE): free to use, change and share.
